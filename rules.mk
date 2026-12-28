@@ -4,11 +4,7 @@ ALLOW_WARNINGS = yes
 # LTO must be disabled for RP2040 builds
 LTO_ENABLE = no
 
-SPLIT_KEYBOARD = yes
-SWAP_HANDS_ENABLE = yes
-
-# PIO serial/WS2812 drivers must be used on RP2040
-SERIAL_DRIVER = vendor
+# PIO WS2812 driver must be used on RP2040
 WS2812_DRIVER = vendor
 
 #SPACE SAVING
